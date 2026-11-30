@@ -12,8 +12,8 @@ RUN npm ci --omit=dev --ignore-scripts \
   && npm cache clean --force \
   && rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx \
   && apk add --no-cache --upgrade \
-  libcrypto3 \
-  libssl3 \
+  libcrypto3=3.5.9-r1 \
+  libssl3=3.5.9-r1 \
   zlib \
   su-exec
 
