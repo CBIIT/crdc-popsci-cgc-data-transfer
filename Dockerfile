@@ -12,8 +12,11 @@ RUN npm ci --omit=dev --ignore-scripts \
   && npm cache clean --force \
   && rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx \
   && apk add --no-cache --upgrade \
-  libcrypto3 \
-  libssl3 \
+  'busybox>=1.37.0-r31' \
+  'busybox-binsh>=1.37.0-r31' \
+  'ssl_client>=1.37.0-r31' \
+  'libcrypto3>=3.5.10-r0' \
+  'libssl3>=3.5.10-r0' \
   zlib \
   su-exec
 
